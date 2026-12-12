@@ -17,8 +17,9 @@
 ### 👨‍💻 About Me
 
 - 🎓 **MS in Information Systems @ Northeastern University**
+- 📚 Experienced in Power Apps, Power Automate approval flows and SharePoint migrations
 - 🛠️ I build **end-to-end data workflows and Agentic workflows** — from messy raw data to polished dashboards
-- 🌐 Skilled in **AI**, **Python**, **SQL**, **Power BI**, **Snowflake**, **Azure**, **ML**, and **Databricks**
+- 🌐 Skilled in **AI**, **Python**, **SQL**, **Power Apps**, **Snowflake**, **Azure**, **SharePoint**, **ML** and **Databricks**
 - 💬 I speak fluent SQL, Python and occasionally Pandas 🐼
 - 🎯 Interested in **AI Engineering**, **Data Engineering**, **Analytics**, and **BI**
 - 📬 Reach out to collaborate or just talk data or AGI🙃!
