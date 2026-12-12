@@ -4,7 +4,7 @@
 
 
 <h3 align="center">
-  <span style=color:EFEEEA;>🔍 Data Whisperer | 🔧 ETL Engineer in the Making | 📊 BI Storyteller | 👨‍💻 Data Analyst</span>
+  <span style=color:EFEEEA;>🔍 Data Whisperer | 🔧 Engineer in the Making | 📊 BI Storyteller | 👨‍💻 AI Data Engineer</span>
 </h3>
 
 <p align="center">
@@ -16,10 +16,10 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 Currently pursuing **MS in Information Systems @ Northeastern University**
-- 🛠️ I build **end-to-end data workflows adn Agentic workflows** — from messy raw data to polished dashboards
+- 🎓 **MS in Information Systems @ Northeastern University**
+- 🛠️ I build **end-to-end data workflows and Agentic workflows** — from messy raw data to polished dashboards
 - 🌐 Skilled in **AI**, **Python**, **SQL**, **Power BI**, **Snowflake**, **Azure**, **ML**, and **Databricks**
-- 💬 I speak fluent SQL, Python, and occasionally Pandas 🐼
+- 💬 I speak fluent SQL, Python and occasionally Pandas 🐼
 - 🎯 Interested in **AI Engineering**, **Data Engineering**, **Analytics**, and **BI**
 - 📬 Reach out to collaborate or just talk data or AGI🙃!
 
@@ -98,7 +98,7 @@ Data Skills   →  AI, ETL Pipelines, KPI Dashboards, Data Cleaning & Profiling,
 
 ---
 ### 🤝 Let's Connect
-<p align="center"> <a href="https://www.linkedin.com/in/je-pulipati/" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white"></a> 
+<p align="center"> <a href="https://www.linkedin.com/in/kailash-p/" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&logoColor=white"></a> 
 <a href="mailto:pulipati.j@northeastern.edu"><img alt="Email" src="https://img.shields.io/badge/Gmail-red?logo=gmail&logoColor=white"></a> 
 <a href="https://je-sai-kailash-pulipati.framer.website" target="_blank"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-black?logo=framer&logoColor=white"></a> </p>
 
